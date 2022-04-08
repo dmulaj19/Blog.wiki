@@ -12,3 +12,5 @@ For the technologies we could use I want to work with:
 2. MySQL
 3. Javascript  
 4. PHP
+
+## Week 2
