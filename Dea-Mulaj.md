@@ -14,3 +14,5 @@ The focus of this week was to design use cases and activity diagrams for our pla
 At first, during our first weekly meet we discuessed our notes from the lecture and shared our knowledge and understanding of the above topics. Then we decided to research the topics even further and each of us was assigned to design the use cases as well as some activity diagram. In order to start with the task, together we listed the actions that each actor of the sytem would take, such as register, login, creation of blogs etc. 
 During the second meet of the same week, we compared the diagrams that each of us had come up with and built the final and all inclusive diagrams that we would upload.
 
+
+
