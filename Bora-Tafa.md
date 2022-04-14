@@ -14,6 +14,6 @@ BackEnd=>  Php
 ***
 
 ## **Week 2**
-On Wednesday, the first meeting of the week focused on designing use cases and activity diagrams for the platform. We went over the lecture notes and discussed them during this meeting, as well as shared our understanding of the use cases and activity diagram.
+The first meeting of the week was held on Wednesday, and it focused on creating use cases and activity diagrams for the platform. We brainstormed the actions that each actor in the system would take, such as registering, logging in, creating blogs, user activities such as commenting and liking posts, and so on. During this meeting, we reviewed and discussed the lecture notes, as well as shared our understanding of the use cases and activity diagram.
 
 We checked and compared the diagrams that each of us had sketched and came up with and built the final diagrams that would be uploaded at our second meeting this week held on Thursday. I based the diagrams on the lecture notes and also looked up some examples online. I created my final diagrams to present at the meeting using the website draw.io.
