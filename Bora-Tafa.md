@@ -9,3 +9,11 @@ FrontEnd=> HTML/CSS
 
 BackEnd=>  Php
 	   MySQL
+
+
+***
+
+## **Week 2**
+On Wednesday, the first meeting of the week focused on designing use cases and activity diagrams for the platform. We went over the lecture notes and discussed them during this meeting, as well as shared our understanding of the use cases and activity diagram.
+
+We checked and compared the diagrams that each of us had sketched and came up with and built the final diagrams that would be uploaded at our second meeting this week held on Thursday. I based the diagrams on the lecture notes and also looked up some examples online. I created my final diagrams to present at the meeting using the website draw.io.
