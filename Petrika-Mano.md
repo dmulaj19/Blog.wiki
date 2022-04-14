@@ -25,6 +25,7 @@ In our second meeting we discussed about the roles for each member of the group.
 * Motivates the group
 * Examines the benefits of the adjustments and new features
 * Supports new ideas
+
 Also this week we focus on designing use cases and activity diagrams for our platform.We discussed our lecture notes and shared our knowledge and comprehension of the themes mentioned above.Then we decided to dig deeper into the themes, and each of us was given the task of designing use cases as well as an activity diagram.In the second meeting for this week we looked at everyone's work,we brainstormed the actions that each system actor would do, such as registering,creating blogs,approve blog creation and manage it etc.We compared the diagrams that each of us had created and then created the final, all-encompassing diagrams that we would post.  
 
 
