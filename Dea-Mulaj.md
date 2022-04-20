@@ -14,5 +14,16 @@ The focus of this week was to design use cases and activity diagrams for our pla
 At first, during our first weekly meet we discuessed our notes from the lecture and shared our knowledge and understanding of the above topics. Then we decided to research the topics even further and each of us was assigned to design the use cases as well as some activity diagram. In order to start with the task, together we listed the actions that each actor of the sytem would take, such as register, login, creation of blogs etc. 
 During the second meet of the same week, we compared the diagrams that each of us had come up with and built the final and all inclusive diagrams that we would upload.
 
+### Week 3
+During the third week I proposed for an online meet to be held on Tuesday, during which we could do the task assignment. I concluded that we needed to work in order to:
+*  extend our use cases to specific users (Dea)
+*  add more activity diagrams (Bjorni & Alba)
+*  write the functional requirements (Henri)
+*  write the non functional requirements (Bora)
+*  come up with idea for the UI with sketches after research on similar platforms (Petrika)
+*  complete section 1 & 2 of documentation (Dea)
+
+The deadline for the above tasks would be on Wednesday evening. On Thurday I wrote the meeting report as well as pushed the changes to our repo.
+
 
 
