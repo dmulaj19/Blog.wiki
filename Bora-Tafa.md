@@ -17,3 +17,11 @@ BackEnd=>  Php
 The first meeting of the week was held on Wednesday, and it focused on creating use cases and activity diagrams for the platform. We brainstormed the actions that each actor in the system would take, such as registering, logging in, creating blogs, user activities such as commenting and liking posts, and so on. During this meeting, we reviewed and discussed the lecture notes, as well as shared our understanding of the use cases and activity diagram.
 
 We checked and compared the diagrams that each of us had sketched and came up with and built the final diagrams that would be uploaded at our second meeting this week held on Thursday. I based the diagrams on the lecture notes and also looked up some examples online. I created my final diagrams to present at the meeting using the website draw.io.
+
+
+***
+
+## **Week 3**
+We had two meetings the third week. Dea assigned tasks to each member of the group to work on during the first meeting on Tuesday, as follows: Dea would apply our use cases to specific users and finish sections 1 and 2 of the documentation. More activity diagrams would be added by Alba and Bjorni. Henri would create the functional specifications. Bora would be in charge of writing the non-functional requirements. After conducting research on similar platforms, Petrika would sketch out a design for the user interface. For my assignments, I looked up some samples to get a better idea of what I would do to create the non-functional requirements for our own project. A deadline was set for the tasks until Wednesday evening, when we held our second meeting to discuss our progress.
+
+***
