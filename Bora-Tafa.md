@@ -4,8 +4,8 @@ In the first week we decided on the group leader and later on we made a meeting 
 
 My suggestion about the technologies that we could use were:
 
-FrontEnd=> *HTML*CSS
-	   *JavaScript
+FrontEnd=> HTML/CSS
+	   JavaScript
 
 BackEnd=>  Php,
 	   MySQL
