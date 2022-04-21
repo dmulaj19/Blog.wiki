@@ -7,7 +7,7 @@ My suggestion about the technologies that we could use were:
 FrontEnd=> HTML/CSS
 	   JavaScript
 
-BackEnd=>  Php
+BackEnd=>  Php,
 	   MySQL
 
 
