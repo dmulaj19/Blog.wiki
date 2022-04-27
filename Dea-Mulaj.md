@@ -25,5 +25,8 @@ During the third week I proposed for an online meet to be held on Tuesday, durin
 
 The deadline for the above tasks would be on Wednesday evening. On Thurday I wrote the meeting report as well as pushed the changes to our repo.
 
-
+### Week 4 
+The focus of week 4 for us was to add Swimlane and State diagrams to the collection of diagrams. I proposed for the online meet to be on Wednesday and for the above mentioned diagrams to be discussed among us. I also planned to give an introduction to how to use Git, in order for everyone to be able to commit and push their changes to the repo. We decided on the assignment of tasks as follows:
+* Swimlane (Dea & Alba)
+* State Diagrams (Bjorn & Henri & Petrika & Bora)
 
