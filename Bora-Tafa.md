@@ -25,3 +25,16 @@ We checked and compared the diagrams that each of us had sketched and came up wi
 We had two meetings the third week. Dea assigned tasks to each member of the group to work on during the first meeting on Tuesday, as follows: Dea would apply our use cases to specific users and finish sections 1 and 2 of the documentation. More activity diagrams would be added by Alba and Bjorni. Henri would create the functional specifications. Bora would be in charge of writing the non-functional requirements. After conducting research on similar platforms, Petrika would sketch out a design for the user interface. For my assignments, I looked up some samples to get a better idea of what I would do to create the non-functional requirements for our own project. A deadline was set for the tasks until Wednesday evening, when we held our second meeting to discuss our progress.
 
 ***
+
+## **Week 4**
+
+We had two meetings this week, as usual, on Wednesday and Thursday. We discussed Swimlanes and State Diagrams in the first meeting and assigned the following tasks for this week:
+
+Alba, Dea, and Petrika would collaborate with the Swimlane.
+Bora, Bjorni, Henri, and Petrika would also use State diagrams. 
+
+To be more specific, my responsibilities included creating log in/out State diagrams, and I made the diagrams using draw.io. The deadline for the above mentioned tasks would be Thursday evening, when we would present our work progress.
+Dea also assisted us before our meeting ended by teaching us how to use Git so that we could commit and push our changes to the repository.
+
+
+***
