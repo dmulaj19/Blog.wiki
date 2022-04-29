@@ -1,4 +1,4 @@
-# Meeting Report
+# Weekly Meeting Reports
 ## Week 1
 
 Brief summary:
