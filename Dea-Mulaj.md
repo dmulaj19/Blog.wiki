@@ -31,6 +31,6 @@ The focus of week 4 for us was to add Swimlane and State diagrams to the collect
 * State Diagrams (Bjorn & Henri & Petrika & Bora)
 
 ### Week 5 
-During this week, I thought it would be a good idea to start working on our database design. We had an online meet to discuss about entitites and their relationships in order to come up with the ERD diagram. Each of us presented their idea and then we came up with the final diagram. I exported the file and pushed it to the repository as well as prepared the meeting report for this week. 
+During this week, I thought it would be a good idea to start working on our database design. We had an online meet to discuss about entitites and their relationships in order to come up with the ERD diagram. Each of us presented their idea and then we came up with the final diagram. I exported the file and pushed it to the repository as well as prepared the meeting report for this week. I have also started work on configuring MySQL for our Spring Boot Application.
 
 
