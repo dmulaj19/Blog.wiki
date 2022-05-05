@@ -38,3 +38,10 @@ Dea also assisted us before our meeting ended by teaching us how to use Git so t
 
 
 ***
+
+## **Week 5**
+
+This week, the leader suggested that we begin working on our database design. We discussed the entities and their relationships during the online meeting so that we could create the ERD diagram. We came up with the final diagram after presenting ideas.
+
+
+***
