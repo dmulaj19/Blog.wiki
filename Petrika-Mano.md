@@ -41,10 +41,17 @@ For this week I searched for similar platforms and came up with a platform which
 In our second meeting we discussed the completed tasks with each other and everyone fixed the mistakes.Also we came up with the final document and sketches which will be posted as soon as possible before friday. 
 
 # Week 4
-For this week we made two online meeting,Wednesday and Thursday respectively.In the First meeting we divide the task for everyone to work with as below:
+For this week we made two online meetings,Wednesday and Thursday respectively.In the First meeting we divide the task for everyone to work with as below:
 * Swimlane (Petrika & Dea & Alba)
 * State Diagrams (Bjorn & Henri & Petrika & Bora)
 
 Also our group Leader (Dea) planned to give us an introduction to how to use Git(What to download and the codes for git terminal),in order for everyone to be able to commit and push their changes to the repository.After this tutorial I tried it myself to push the some materials in the repository.The deadline for the above tasks would be on Thursday evening.In the second meeting we discussed the progress with our tasks.I presented my Swimlane diagram and my state diagram with the others.Then we corrected each other mistakes in the diagrams.In the end of the meeting we decided which are the best diagrams to push them in the repository,but they aren't the final version(week by week we may change them).     
   
+# Week 5
+In this week we made two online meetings as always,Tuesday and Wednesday respectively.In the first meeting we discussed the task for this week which are:
+* Work on ERD Diagrams
+* Create the database on Navicat
+
+Also in our second meeting we discussed about entities and their relationships in order to came up with the final ERD diagram.After this we fixed some mistakes in the ERD diagram.Each of us presented their idea and then we came up with the final diagram.Then we fix the mistakes in the state diagram because we understand much better the building of them.In the end we discussed about the database and the leader(Dea) which has most experience in Spring Boot worked on configuring MySQL for our Spring Boot Application.To conclude we exported the files and pushed them to the repository. 
+
 
