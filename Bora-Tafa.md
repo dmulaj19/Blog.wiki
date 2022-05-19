@@ -66,8 +66,7 @@ Henri's tasks:
 Object Diagram 
 
 Petrika's tasks: 
-Research on Class diagram  
-Make State diagram 
+Research on Class diagram and Make State diagram 
 
 I based the DFD diagrams on the lectures presented in class as well as some internet searches to get a better idea and understanding. On Thursday, we presented our work to see if there were any errors.
 ***
