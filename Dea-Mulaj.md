@@ -34,7 +34,8 @@ The focus of week 4 for us was to add Swimlane and State diagrams to the collect
 During this week, I thought it would be a good idea to start working on our database design. We had an online meet to discuss about entitites and their relationships in order to come up with the ERD diagram. Each of us presented their idea and then we came up with the final diagram. I exported the file and pushed it to the repository as well as prepared the meeting report for this week. I have also started work on configuring MySQL for our Spring Boot Application.
 
 ### Week 6 
-We decided that the main focus for the upcoming two weeks would be to complete all diagrams and requirements. I proposed for the meeting to be held on Wednesday, using Google Meet as per usual. We discussed our knowledge on sequence and class diagrams. I created specific tasks for everybody and also answered questions regarding the tasks. Also, I prepared the meeting report for this week, based on the meeting and workflow.
+We decided that the main focus for the upcoming two weeks would be to complete all diagrams and requirements. 
+I proposed for the meeting to be held on Wednesday, using Google Meet as per usual. We discussed our knowledge on sequence and class diagrams. I created specific tasks for everybody and also answered questions regarding the tasks. Also, I prepared the meeting report for this week, based on the meeting and workflow.
 
 
 
