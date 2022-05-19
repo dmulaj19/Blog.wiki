@@ -54,4 +54,13 @@ In this week we made two online meetings as always,Tuesday and Wednesday respect
 
 Also in our second meeting we discussed about entities and their relationships in order to came up with the final ERD diagram.After this we fixed some mistakes in the ERD diagram.Each of us presented their idea and then we came up with the final diagram.Then we fix the mistakes in the state diagram because we understand much better the building of them.In the end we discussed about the database and the leader(Dea) which has most experience in Spring Boot worked on configuring MySQL for our Spring Boot Application.To conclude we exported the files and pushed them to the repository. 
 
+# Week 6
+For this week we made two online meetings,Wednesday and Thursday respectively.In the First meeting we decide that the work on backend rest API should start next week and we divide the task for everyone to work with as below:
+* Research on Class diagram and make State diagram (Petrika)
+* DFD (Bora)
+* Sequence Diagram(Alba & Dea & Bjorn)
+* Object Diagram (Henri)
+
+The deadline for the above tasks would be on Thursday evening.Firsly I made some changes in the state diagrams because some of them was wrong,so I need to rebuilt them.Then based on the ERD diagram made by Dea ,I made some research on the class diagram(to be continued in the weekend).In the second meeting we discussed the progress we had made with our tasks.I presented my reseaches on Class diagram and my state diagram with the others.Also we corrected each other mistakes in the diagrams.In the end of the meeting we decided which are the best diagrams to push them in the repository.
+
 
