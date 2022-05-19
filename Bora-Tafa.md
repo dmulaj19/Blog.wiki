@@ -50,13 +50,24 @@ This week, the leader suggested that we begin working on our database design. We
 
 This week, two online meetings were held, on Wednesday and Thursday. It was decided at the first meeting that we should finish all diagrams and requirements. Our leader had assigned specific tasks to each of us and had presented them to us. The following were the assignments:
 
+Alba's tasks:
+Sequence Diagram
+
+Bjorni's tasks:
+Sequence Diagram
+
+Bora's tasks:
+DFD 
+
+Dea's tasks:
+Sequence Diagram
+
+Henri's tasks:
+Object Diagram 
+
 Petrika's tasks: 
 Research on Class diagram  
 Make State diagram 
 
-Bora tasks:
-DFD 
-
-Sequence Diagram(Alba & Dea & Bjorn)
-Object Diagram (Henri
+I based the DFD diagrams on the lectures presented in class as well as some internet searches to get a better idea and understanding. On Thursday, we presented our work to see if there were any errors.
 ***
