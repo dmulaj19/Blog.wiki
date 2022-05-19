@@ -45,3 +45,18 @@ This week, the leader suggested that we begin working on our database design. We
 
 
 ***
+
+## **Week 6**
+
+This week, two online meetings were held, on Wednesday and Thursday. It was decided at the first meeting that we should finish all diagrams and requirements. Our leader had assigned specific tasks to each of us and had presented them to us. The following were the assignments:
+
+Petrika's tasks: 
+Research on Class diagram  
+Make State diagram 
+
+Bora tasks:
+DFD 
+
+Sequence Diagram(Alba & Dea & Bjorn)
+Object Diagram (Henri
+***
