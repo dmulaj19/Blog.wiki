@@ -63,4 +63,14 @@ For this week we made two online meetings,Wednesday and Thursday respectively.In
 
 The deadline for the above tasks would be on Thursday evening.Firsly I made some changes in the state diagrams because some of them was wrong,so I need to rebuilt them.Then based on the ERD diagram made by Dea ,I made some research on the class diagram(to be continued in the weekend).In the second meeting we discussed the progress we had made with our tasks.I presented my reseaches on Class diagram and my state diagram with the others.Also we corrected each other mistakes in the diagrams.In the end of the meeting we decided which are the best diagrams to push them in the repository.
 
+# Week 7
+For this week we made two online meetings,Sunday and Thursday respectively.This week we start working with the application.In the first meeting we discussed the task for this week which are:
+* Spring Boot / MySQL integration, Json Web Token authentication/ Create a Postman Collection to test Rest API.(Dea)
+* Work User and User Roles model/controller/service.(Alba & Bjorn)
+* Create a React App and import specific packages we have decided to use.(Petrika)
+* Work on routing in the React App.(Bora)
+* Work on Login/ Register pages.(Henri)
+
+The deadline for the above tasks would be on Thursday evening.Firstly I made some changes in the state diagrams because some of them was wrong,so I need to rebuilt them,I pushed them into the respository.Also I started with the frontend part where I created a react Application and import specific packages we have decided to use.Then I discussed the progress and difficulties I have had for my task with the others.We helped each other for the errors we faced off and we made some test for the API using PostMan.In the end of the meeting our leader prepared the meeting report.
+
 
