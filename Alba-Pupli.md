@@ -21,3 +21,14 @@ On Wednesday we had a brief meeting to discuss our tasks up to where we had work
 ## Week 4
 Brief summary:
 This week we had a meeting on Wednesday and our tasks were to create Swimlane and State Diagrams for our platform project. After dividing the tasks among us: Dea, Petrika and I had to create the Swimlane diagrams, while Bjorn, Bora, Henri and Petrika had to work on state diagrams. Afterwards, our team leader held a brief introduction on how to use Git and showed how we could commit and push changes in the repository.
+
+## Week 5
+Brief summary:
+This week we had a meeting on Tuesday and our goal was to discuss our platform's database design. We discussed and decided on entities, attributes and relationships, and then came up with the specific ER Diagram. The final diagram was pushed to the repository by our team leader, Dea Mulaj.
+
+## Week 6
+Brief Summary:
+This week's meeting was held on Wednesday online and we aimed to continue working on diagrams and requirements. After discussing our knowledge and and questions for the related topics, the tasks were divided. I worked with the sequence diagrams and created the Update Post and Create Blog Sequence Diagrams for the Blogger Actor.
+
+## Week 7
+This week we thought that we were ready to start with the coding phase for the web application. The team leader specified the task descriptions for each of the members. Dea, Bjorn and I started working on the RestAPI using Spring Boot, along we were testing it with Postman. The Frontend part will be task of Henri, Petrika and Bora. 
