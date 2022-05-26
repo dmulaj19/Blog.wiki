@@ -37,5 +37,8 @@ During this week, I thought it would be a good idea to start working on our data
 We decided that the main focus for the upcoming two weeks would be to complete all diagrams and requirements. 
 I proposed for the meeting to be held on Wednesday, using Google Meet as per usual. We discussed our knowledge on sequence and class diagrams. I created specific tasks for everybody and also answered questions regarding the tasks. Also, I prepared the meeting report for this week, based on the meeting and workflow.
 
+### Week 7
+For the 7th week I proposed to start working on the Application. I created the task descriptions for each of the team members. Together with Alba and Bjorn I started to work on the RestAPI using Spring Boot as well as testing it with Postman. For the frontend part of the app I divided the tasks between Henri/ Petrika & Bora. During the meeting the progress and difficulties were discussed. I also prepared the meeting report.
+
 
 
