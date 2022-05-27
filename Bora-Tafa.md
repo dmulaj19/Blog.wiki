@@ -70,3 +70,8 @@ Research on Class diagram and Make State diagram
 
 I based the DFD diagrams on the lectures presented in class as well as some internet searches to get a better idea and understanding. On Thursday, we presented our work to see if there were any errors.
 ***
+
+## **Week 7**
+
+We began working on the application this week. Dea began by assigning tasks.Dea will work on Spring Boot/MySQL integration, Json Web Token  /Create a Postman Collection to test the Rest API. Alba and Borni would work on: Work User and User Roles model/controller/service. Petrika would work on Creating a React App and import specific packages we have decided to use. Working on routing in the React App was my task. Henri would work on: Login/Registration pages. The progress and difficulties were discussed during the meetings.
+***
