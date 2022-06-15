@@ -84,4 +84,15 @@ For this week we made two online meetings,Sunday and Thursday respectively.Work 
 
 The deadline for the above tasks would be on Thursday evening.Now the project is nearing completion so I created a better idea which helped me to build the sequence diagrams for this cases:Blogger log out,Blog visitor create profile,Admin accept_decline blog and the blog visitor unfollow/follow.After some sketches I made them using the draw.oi tool.In the second meeting we discussed the progress and updated some of the diagrams because they had some mistakes.Also we helped Dea to finish database design as soon as possible to continue work on Rest API with Spring Boot.In the end of the meeting we pushed them into the respository.
 
+# Week 9
+For this week we made two online meetings,Monday and Thursday respectively.Continue working on the application (backend rest API part and frontend part).In the first meeting we discussed the task for this week which are:
+* Component and pages for Admin in the frontend part, Spring controllers and relationship for comments, categories(Dea)
+* Likes and dislikes of comments managed in backend (Alba)
+* Testing API with Postman (Bjorn)
+* Additional work on sequence diagram and activity diagrams, component of Posts for Blogger in frontend.(Petrika)
+* Deployment Diagram (Bora)
+* Work on collaboration diagram (Henri)
+
+The deadline for the above tasks would be on Thursday evening.Firstly I made some changes in the sequence diagrams builted in the previous week and pushed them in the respository.Also I made some other sequence diagrams for this cases:Admin blog delete,Blogger request to delete blog using the draw.oi tool.After I made the activity diagram for admin page,admin logout/login and I worked on component of Posts for Blogger in frontend.Then after made the prototypes for the project I pushed them in the respository.In the second meeting we discussed the progress and updated some of the diagrams because they had some mistakes.In the end of the meeting we pushed them into the respository and our leader prepared the meeting report.
+
 
