@@ -60,19 +60,19 @@ I presented my work, while Petrika presented his researches on the class diagram
 We scheduled two online meetings for this week, on Sunday and Thursday, respectively. We'll begin working with the application this week. We covered the tasks for this week at our first meeting:
 
 
-Spring Boot / MySQL integration, Json Web Token authentication/ Create a Postman Collection to test Rest API.
+- Spring Boot / MySQL integration, Json Web Token authentication/ Create a Postman Collection to test Rest API.
 (Dea)
 
-Work User and User Roles model/controller/service
+- Work User and User Roles model/controller/service
 (Alba & Bjorn)
 
-Create a React App and import specific packages we have decided to use.
+- Create a React App and import specific packages we have decided to use.
 (Petrika)
 
-Work on routing in the React App.
+- Work on routing in the React App.
 (Bora)
 
-Work on Login/ Register pages.
+- Work on Login/ Register pages.
 (Henri)
 
 **The deadline for the aforementioned responsibilities is Thursday evening.**
