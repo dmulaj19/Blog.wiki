@@ -73,4 +73,15 @@ For this week we made two online meetings,Sunday and Thursday respectively.This 
 
 The deadline for the above tasks would be on Thursday evening.Firstly I made some changes in the state diagrams because some of them was wrong,so I need to rebuilt them,I pushed them into the respository.Also I started with the frontend part where I created a react Application and import specific packages we have decided to use.Then I discussed the progress and difficulties I have had for my task with the others.We helped each other for the errors we faced off and we made some test for the API using PostMan.In the end of the meeting our leader prepared the meeting report.
 
+# Week 8
+For this week we made two online meetings,Sunday and Thursday respectively.Work on the application continues (backend rest API part and frontend part).In the first meeting we discussed the task for this week which are:
+* Configure Spring Security, implement relationships of entities in Spring Boot, Blog Controller, Post Controller(Dea)
+* Added additional tables to DB and entities in Java (Alba)
+* Testing API with Postman (Bjorn)
+* Additional work on sequence diagram(Petrika)
+* Additional work on DFD (Bora)
+* Work on collaboration diagram (Henri)
+
+The deadline for the above tasks would be on Thursday evening.Now the project is nearing completion so I created a better idea which helped me to build the sequence diagrams for this cases:Blogger log out,Blog visitor create profile,Admin accept_decline blog and the blog visitor unfollow/follow.After some sketches I made them using the draw.oi tool.In the second meeting we discussed the progress and updated some of the diagrams because they had some mistakes.Also we helped Dea to finish database design as soon as possible to continue work on Rest API with Spring Boot.In the end of the meeting we pushed them into the respository.
+
 
