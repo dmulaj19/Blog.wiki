@@ -27,9 +27,9 @@ to do changes to our github respositoory, by using comit and push.
 
 As usual, we held two online meetings this week, on Tuesday and Wednesday. At our first meeting, we covered our tasks
 
-1.Work on ERD Diagrams
+- Work on ERD Diagrams
 
-2.Create the database on Navicat
+- Create the database on Navicat
 --------------------------------------
 We also talked about entities and their relationships at our second meeting, which helped us come up with the final ERD design.
 Following that, we corrected certain errors in the ERD diagram.
@@ -43,13 +43,13 @@ To finish it of, we exported the files and pushed them to the repository.
 
 We scheduled two online meetings this week, on Wednesday and Thursday, respectively. We decided at the first meeting that work on the backend rest API should begin next week, and we divided the tasks for everyone to work on as follows:
 
-Research on Class diagram and make State diagram (Petrika)
+- Research on Class diagram and make State diagram (Petrika)
 
-DFD (Bora)
+- DFD (Bora)
 
-Sequence Diagram(Alba & Dea & Bjorn)
+- Sequence Diagram(Alba & Dea & Bjorn)
 
-Object Diagram (Henri)
+- Object Diagram (Henri)
 ------------------------------------------------------
 The deadline for the above duties is Thursday evening.
 I made the required object diagrams in time.
