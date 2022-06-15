@@ -38,3 +38,22 @@ We then corrected the errors in the state diagram since we have a better unders
 Finally, we talked about the database, and the leader (Dea), who has the greatest Spring Boot knowledge, worked on setting up MySQL 
 for our Spring Boot application.
 To finish it of, we exported the files and pushed them to the repository.
+
+**Week 6**
+
+We scheduled two online meetings this week, on Wednesday and Thursday, respectively. We decided at the first meeting that work on the backend rest API should begin next week, and we divided the tasks for everyone to work on as follows:
+
+Research on Class diagram and make State diagram (Petrika)
+
+DFD (Bora)
+
+Sequence Diagram(Alba & Dea & Bjorn)
+
+Object Diagram (Henri)
+------------------------------------------------------
+The deadline for the above duties is Thursday evening.
+I made the required object diagrams in time.
+At the second meeting, we discussed how far we'd gotten on our tasks.
+I presented my work, while Petrika presented his researches on the class diagram, which we had to complete by the weekend. In the end of the meeting, we decided on which diagrams are the best to be pushed in the respository.
+
+**Week 7**
