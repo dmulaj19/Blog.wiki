@@ -75,3 +75,38 @@ I based the DFD diagrams on the lectures presented in class as well as some inte
 
 We began working on the application this week. Dea began by assigning tasks.Dea will work on Spring Boot/MySQL integration, Json Web Token  /Create a Postman Collection to test the Rest API. Alba and Borni would work on: Work User and User Roles model/controller/service. Petrika would work on Creating a React App and import specific packages we have decided to use. Working on routing in the React App was my task. Henri would work on: Login/Registration pages. The progress and difficulties were discussed during the meetings.
 ***
+
+## **Week 8**
+We scheduled two online meetings for this week on Sunday and Thursday. The application is still being worked on the backend rest API part and frontend part.  We also covered the tasks for this week at our first meeting. The tasks would have a deadline of Thursday. We discussed the progress at the second meeting and revised some of the diagrams that had some errors. We also assisted Dea in completing the database design as quickly as possible so that she could continue working on the Rest API with Spring Boot.
+This week's tasks:
+Dea=> Configure Spring Security, implement relationships of entities in Spring Boot, Blog Controller, Post Controller
+Alba => Added additional tables to DB and entities in Java 
+Bjorn=> Testing API with Postman 
+Petrika=> Additional work on sequence diagram
+Bora=> Additional work on DFD 
+Henri=> Work on collaboration diagram 
+***
+
+## **Week 9**
+We scheduled two online meetings for this week, on Monday and Thursday.  Working on the application as usual for the frontend and backend rest API. 
+We covered the tasks for this week at our first meeting:
+Dea: Component and pages for Admin in the frontend part, Spring controllers and relationship for comments, categories
+Alba: Likes and dislikes of comments managed in backend
+Bjorn: Testing API with Postman
+Petrika: Additional work on sequence diagram and activity diagrams, component of Posts for Blogger in frontend.
+Bora: Deployment Diagram 
+Henri: Work on collaboration diagram
+
+The deadline for the aforementioned tasks was on Thursday. I began by opening the lecture notes in order to gain a better idea of how to build the diagrams, and I also looked up some examples online. Then I used draw.io to create the diagrams. After I finished, I consulted with my teammates to get their feedback. After that, I pushed it into the repository. We discussed the progress at the second meeting and revised some of the diagrams that had some errors. We put them into the repository at the end of the meeting, and our leader created the meeting report.
+***
+
+## **Week 10**
+We scheduled two online meetings for this week. The application is being worked on the frontend and backend rest API part. I completed the diagram using the same way as last week and then pushed it into the repository. At the meeting, we discussed the progress and revised the diagrams as usual to finish them.
+The tasks for this week were:
+Dea: Finishing work in the backend and frontend on application. Added class diagram.
+Alba: Finishing work with activity diagrams, sequence and swimlanes. Also worked on updating non-functional requirement.
+Bjorn: Testing API with Postman.
+Petrika: Additional work on sequence diagram and activity diagrams. Added alerts in frontend.
+Bora: Component Diagram.
+Henri: Added alerts in frontend.
+***
