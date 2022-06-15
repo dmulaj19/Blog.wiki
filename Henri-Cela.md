@@ -57,3 +57,26 @@ At the second meeting, we discussed how far we'd gotten on our tasks.
 I presented my work, while Petrika presented his researches on the class diagram, which we had to complete by the weekend. In the end of the meeting, we decided on which diagrams are the best to be pushed in the respository.
 
 # **Week 7**
+We scheduled two online meetings for this week, on Sunday and Thursday, respectively. We'll begin working with the application this week. We covered the tasks for this week at our first meeting:
+
+
+Spring Boot / MySQL integration, Json Web Token authentication/ Create a Postman Collection to test Rest API.
+(Dea)
+
+Work User and User Roles model/controller/service
+(Alba & Bjorn)
+
+Create a React App and import specific packages we have decided to use.
+(Petrika)
+
+Work on routing in the React App.
+(Bora)
+
+Work on Login/ Register pages.
+(Henri)
+
+**The deadline for the aforementioned responsibilities is Thursday evening.**
+
+I worked on domain requirements, with the help of Alba, and then
+I made the all the neseccary "Collaboration DIagrams", which were a part of my taks. 
+At the second meeting, we helped each other for the errors we faced off and we made some test for the API using PostMan.In the end of the meeting our leader prepared the meeting report.
