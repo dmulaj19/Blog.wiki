@@ -1,4 +1,4 @@
-**Week 1**
+# **Week 1**
 
 The first week was our introduction week, where we held a meeting to discuss our goal and objectives, and create a general idea of what our project would be, and a basic acknowledgement of each members preferences and strong points, in order to decide the languages we would use, and who would work on Front-end, and who would work on Back-end
 
@@ -27,9 +27,9 @@ to do changes to our github respositoory, by using comit and push.
 
 As usual, we held two online meetings this week, on Tuesday and Wednesday. At our first meeting, we covered our tasks
 
-1.Work on ERD Diagrams
+- Work on ERD Diagrams
 
-2.Create the database on Navicat
+- Create the database on Navicat
 
 We also talked about entities and their relationships at our second meeting, which helped us come up with the final ERD design.
 Following that, we corrected certain errors in the ERD diagram.
@@ -39,7 +39,7 @@ Finally, we talked about the database, and the leader (Dea), who has the greates
 for our Spring Boot application.
 To finish it of, we exported the files and pushed them to the repository.
 
-**Week 6**
+ **Week 6**
 
 We scheduled two online meetings this week, on Wednesday and Thursday, respectively. We decided at the first meeting that work on the backend rest API should begin next week, and we divided the tasks for everyone to work on as follows:
 
