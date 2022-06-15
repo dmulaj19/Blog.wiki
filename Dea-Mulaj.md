@@ -40,5 +40,13 @@ I proposed for the meeting to be held on Wednesday, using Google Meet as per usu
 ### Week 7
 For the 7th week I proposed to start working on the Application. I created the task descriptions for each of the team members. Together with Alba and Bjorn I started to work on the RestAPI using Spring Boot as well as testing it with Postman. For the frontend part of the app I divided the tasks between Henri/ Petrika & Bora. During the meeting the progress and difficulties were discussed. I also prepared the meeting report.
 
+### Week 8 
+During the week 8 I continued working on the backend part of the development. I worked to configure the spring security, cors, csrf. Additinally I implemented Blog and Post controllers as well as the frontend components in ReactJs. I scheduled an online meet to discuss our tasks for the week and prepared a meeting report.s
 
+### Week 9 
+For the week 9th I decided we should focus on finishing up work on diagrams as well as the admin component of the application. I worked on admin functionalities in the backend and front end of the app. There was work to be done in the front end, implementing tables as DataGrid in order to display requests, blogs and users for the admin dashboard. Also the main functionality of activating a request and creating a blog was finished during this week. I scheduled an online meet to discuss the progress on our tasks and prepare the meeting report.
+
+### Week 10
+During week 10 I worked on the Class Diagram as well as added final touches to the code developement. I configured alerts with toastify in reactJs, in order to interact with the user after each action. I worked on making a demo video as well as adding instructions on how to run the application. 
+I scheduled an online meet in order to review all the diagrams again and check out the progress on the final tasks. I prepared a meeting report for the final week.
 
