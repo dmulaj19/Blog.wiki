@@ -22,3 +22,19 @@ On this weeks meeting, which was held on Wednesday, we discussed about swim-lane
 We divided the tasks among us, where Dea, Petrika and Alba worked on swim-lanes, meanwhile I, Bjorn, Bora and 
 Petrika worked on state diagrams. Before concluding the meeting, Dea also introduced us to VisualCode, and how 
 to do changes to our github respositoory, by using comit and push.
+
+**Week 5**
+
+As usual, we held two online meetings this week, on Tuesday and Wednesday. At our first meeting, we covered our tasks
+
+1.Work on ERD Diagrams
+
+2.Create the database on Navicat
+--------------------------------------
+We also talked about entities and their relationships at our second meeting, which helped us come up with the final ERD design.
+Following that, we corrected certain errors in the ERD diagram.
+Each of us gave a presentation, and then we drew the final diagram.
+We then corrected the errors in the state diagram since we have a better understanding of how they are constructed.
+Finally, we talked about the database, and the leader (Dea), who has the greatest Spring Boot knowledge, worked on setting up MySQL 
+for our Spring Boot application.
+To finish it of, we exported the files and pushed them to the repository.
