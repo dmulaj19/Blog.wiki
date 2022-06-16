@@ -18,3 +18,22 @@ This week served as a distribution of personal objective, obviously in a volunta
 * Bora - Non-functional requirements regarding our project 
 * Petrika - Research on similar platforms and contributed with sketches about our platform's potential view
 Later during the week we had a secondary meeting for following up on the status and submission of said tasks. 
+
+## Week 4
+
+The main focus for this week's meeting was to create Swimlane and State Diagrams for the project. Particularly:
+* Dea, Petrika, Alba - Swimlane diagrams
+* Me, Bora, Henri - State Diagrams (Petrika aided in this section as well)
+Also, we had a short briefing about the project's progress so far and a crash course about Git. 
+
+## Week 5
+
+This was one of the key meetings for the performance and delivery of this project. Database design and structure were the main topic where characteristics such as entities, attributes, relationships and ER Diagram were decided. Once an agreement was made, the final product was visualised in our repository as well. 
+
+## Week 6
+
+Considering that the division of tasks was done and everybody was en route to their submission, this meeting was used to share our struggles and completion status. 
+
+## Week 7 
+
+During this timeframe we dived into the technical part where we decided on participants of the BE team (Me, Dea & Alba) who focused on RestAPI and the front-end which was handled by Henri, Petrika and Bora. 
