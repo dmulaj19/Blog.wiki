@@ -103,10 +103,10 @@ The deadline for the aforementioned tasks was on Thursday. I began by opening th
 ## **Week 10**
 We scheduled two online meetings for this week. The application is being worked on the frontend and backend rest API part. I completed the diagram using the same way as last week and then pushed it into the repository. At the meeting, we discussed the progress and revised the diagrams as usual to finish them.
 The tasks for this week were:
-Dea: Finishing work in the backend and frontend on application. Added class diagram.
-Alba: Finishing work with activity diagrams, sequence and swimlanes. Also worked on updating non-functional requirement.
-Bjorn: Testing API with Postman.
+Dea: Finishing work in the backend and frontend on application. Worked on updates in controllers as well as deletes. Added toasts on frontend. Added About Us component in front and the functionality of deleting a category. Added class diagram and worked on component diagram.
+Alba: Worked on Gantt Chart, Network Diagram and Activity Table. Also worked on updating non-functional requirement. Prepared final document to print.
+Bjorn: Testing API with Postman. Wrote test cases and Use Case table.
 Petrika: Additional work on sequence diagram and activity diagrams. Added alerts in frontend.
-Bora: Component Diagram.
-Henri: Added alerts in frontend.
+Bora: Component Diagram and Deployment Diagram.
+Henri: Added alerts in frontend. Worked on collaboration diagram.
 ***
