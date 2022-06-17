@@ -130,3 +130,5 @@ We scheduled two online meetings this week, on Tuesday and Thursday, respectivel
 - Additional work on sequence diagram and activity diagrams.Added alerts in frontend.(Petrika)
 - Component Diagram (Bora)
 - Added alerts in frontend (Henri)
+
+The deadline for the aforementioned responsibilities is Thursday evening. First, I made some modifications to the collaboration diagrams. Now that the project's coding is complete, I needed to alter some of the diagrams using the draw.io tool because I had a clear notion for them. After finalizing the diagrams, I made all the swimlane diagrams, since we hadn't done them yet.  We discussed the progress at the second meeting and revised some of the diagrams that had some errors. We put them into the repository at the end of the meeting, and our leader created the meeting report.
