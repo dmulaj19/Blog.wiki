@@ -37,3 +37,49 @@ Considering that the division of tasks was done and everybody was en route to th
 ## Week 7 
 
 During this timeframe we dived into the technical part where we decided on participants of the BE team (Me, Dea & Alba) who focused on RestAPI and the front-end which was handled by Henri, Petrika and Bora. 
+
+## Week 8 
+
+As usual, during this week we conducted 2 meetings where we discussed about our progress until that point and distribution of tasks. Currently the list goes: 
+* Dea - Configure Spring Security, implement relationships of entities in Spring Boot, Blog Controller, Post Controller
+* Alba - Added additional tables to DB and entities in Java
+* Me - Testing API via Postman
+* Petrika - Additional work on sequence diagram
+* Bora - Additional work on DFD
+* Henri - Additional work collaboration diagram
+
+## Week 9
+
+The project is reaching a more stable state with everybody working to complete each side. This week's tasks are:  
+* Dea - Component and pages for Admin in the frontend part, Spring controllers and relationship for comments
+* Alba - Likes and dislikes of comments managed in backend
+* Me - Testing API via Postman
+* Petrika - Additional work on sequence diagram and activity diagrams, component of Posts for Blogger in frontend
+* Bora - Deployment Diagram
+* Henri - Collaboration diagram
+
+## Week 10 
+Continuous review to finalise the delivery. Weekly objectives are:
+
+1. Dea - * Finishing work in the backend and frontend on application. 
+         * Worked on updates in controllers as well as deletes.
+         * Added toasts on frontend. 
+         * Added About Us component in front and the functionality of deleting a category. 
+         * Added class diagram and worked on component diagram
+
+2. Alba - * Gantt Chart
+          * Network Diagram
+          * Activity Table
+          * Update Non-Functional Requirements
+          * Prepared final document to print
+
+3. Me - * Testing API via Postman
+        * Wrote test cases
+        * Wrote Use Case Table
+
+4. Petrika - * Additional work on sequence diagram and activity diagrams
+             * Added alerts in frontend
+ 
+5. Bora - * Component & Deployment Diagram
+
+6. Henri - * Collaboration diagram
