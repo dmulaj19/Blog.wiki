@@ -101,3 +101,16 @@ The deadline for the aforementioned responsibilities is Thursday evening.
 Now that the project is almost finished, I came up with a better approach that helped me generate the collaboration diagrams for these cases:
 Blogger logs out, blog visitors create profiles, the administrator accepts/denies blogs, etc...
 I created them using the draw.oi tool after several sketching. We discussed the progress at the second meeting and updated some of the diagrams that had some errors. We also assisted Dea in completing the database design as quickly as possible so that she could continue working on the Rest API with Spring Boot. We put these into the repository at the end of the meeting.
+
+# **Week 9**
+
+We held two online meetings this week, on Monday and Thursday, respectively. Work on the application as usual (backend rest API part and frontend part). We covered the tasks for this week at our first meeting:
+
+
+The deadline for the aforementioned responsibilities is Thursday evening.
+First, I updated the collaboration diagrams that I had created the week before and uploaded them to the repository.
+In addition, I created the following sequence diagrams for these cases:
+Admin blog deletion, using the draw.oi tool, Blogger requests the removal of a blog.
+I sent all my work to Alba and Dea for upload, and also worked on the domain requirements.
+We discussed the progress at the second meeting and revised some of the diagrams that had some errors.
+We put them into the repository at the end of the meeting, and our leader created the meeting report.
