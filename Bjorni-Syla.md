@@ -67,7 +67,8 @@ Continuous review to finalise the delivery. Weekly objectives are:
          * Added About Us component in front and the functionality of deleting a category. 
          * Added class diagram and worked on component diagram
 
-2. Alba - * Gantt Chart
+2. Alba - 
+          * Gantt Chart
           * Network Diagram
           * Activity Table
           * Update Non-Functional Requirements
