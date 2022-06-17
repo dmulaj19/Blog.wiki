@@ -106,6 +106,12 @@ I created them using the draw.oi tool after several sketching. We discussed the 
 
 We held two online meetings this week, on Monday and Thursday, respectively. Work on the application as usual (backend rest API part and frontend part). We covered the tasks for this week at our first meeting:
 
+- Component and pages for Admin in the frontend part, Spring controllers and relationship for comments, categories(Dea)
+- Likes and dislikes of comments managed in backend (Alba)
+- Testing API with Postman (Bjorn)
+- Additional work on sequence diagram and activity diagrams, component of Posts for Blogger in frontend.(Petrika)
+- Deployment Diagram (Bora)
+- Work on collaboration diagram (Henri)
 
 The deadline for the aforementioned responsibilities is Thursday evening.
 First, I updated the collaboration diagrams that I had created the week before and uploaded them to the repository.
