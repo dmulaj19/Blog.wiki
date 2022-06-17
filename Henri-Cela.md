@@ -86,10 +86,15 @@ At the second meeting, we helped each other for the errors we faced off and we m
 We scheduled two online meetings for this week, on Sunday and Thursday, respectively. The application is still being worked on (backend rest API part and frontend part). We covered the tasks for this week at our first meeting:
 
 -Configure Spring Security, implement relationships of entities in Spring Boot, Blog Controller, Post Controller(Dea)
+
 -Added additional tables to DB and entities in Java (Alba)
+
 -Testing API with Postman (Bjorn)
+
 -Additional work on sequence diagram(Petrika)
+
 -Additional work on DFD (Bora)
+
 -Work on collaboration diagrams (Henri)
 
 The deadline for the aforementioned responsibilities is Thursday evening.
