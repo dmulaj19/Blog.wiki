@@ -61,11 +61,12 @@ The project is reaching a more stable state with everybody working to complete e
 ## Week 10 
 Continuous review to finalise the delivery. Weekly objectives are:
 
-1. Dea - * Finishing work in the backend and frontend on application. 
-         * Worked on updates in controllers as well as deletes.
-         * Added toasts on frontend. 
-         * Added About Us component in front and the functionality of deleting a category. 
-         * Added class diagram and worked on component diagram
+1. Dea - 
+* Finishing work in the backend and frontend on application. 
+* Worked on updates in controllers as well as deletes.
+* Added toasts on frontend. 
+* Added About Us component in front and the functionality of deleting a category. 
+* Added class diagram and worked on component diagram
 
 2. Alba - 
 * Gantt Chart
@@ -74,13 +75,17 @@ Continuous review to finalise the delivery. Weekly objectives are:
 * Update Non-Functional Requirements
 * Prepared final document to print
 
-3. Me - * Testing API via Postman
-        * Wrote test cases
-        * Wrote Use Case Table
+3. Me -
+* Testing API via Postman
+* Wrote test cases
+* Wrote Use Case Table
 
-4. Petrika - * Additional work on sequence diagram and activity diagrams
-             * Added alerts in frontend
+4. Petrika -
+* Additional work on sequence diagram and activity diagrams
+* Added alerts in frontend
  
-5. Bora - * Component & Deployment Diagram
+5. Bora -
+* Component & Deployment Diagram
 
-6. Henri - * Collaboration diagram
+6. Henri -
+* Collaboration diagram
