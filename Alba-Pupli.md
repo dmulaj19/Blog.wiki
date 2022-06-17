@@ -32,3 +32,12 @@ This week's meeting was held on Wednesday online and we aimed to continue workin
 
 ## Week 7
 This week we thought that we were ready to start with the coding phase for the web application. The team leader specified the task descriptions for each of the members. Dea, Bjorn and I started working on the RestAPI using Spring Boot, along we were testing it with Postman. The Frontend part will be task of Henri, Petrika and Bora. 
+
+## Week 8
+This week we made a review on how much we had progressed with our coding and if there were any documentation work which needed to be done. After reviewing and discussing everything, the team leader decided that I have to add additional tables to Database and entities in Java, Bjorn should test API with Postman, Petrika should extend sequence diagrams, Bora has to work on DFD, Henri should work on collaboration diagrams and Dea herself will be working with Spring security and implement relationships of entities.
+
+## Week 9
+This week I have to work with management of likes and unlike of comments in backend, Dea will develop component and pages for admin in frontend, spring controllers and relationship for comments, categories; Bjorn will continue testing API with Postman, Petrika will continue working on sequence and activity diagrams, along with development of component of posts for blogger in frontend. Bora will work on deployment diagrams and Henri will work on collaboration diagrams.
+
+## Week 10
+On the last week of project development, we all agreed to complete the documentation work with diagrams or other papers which are missing, and also review the already pushed on git documentation to see whether they are okay to submit or should be modified. This week I worked on updating non-functional requirements, added some activity diagrams, sequence diagrams and object diagram, prepared gantt chart, activity network diagram, activity table and also the final documentation to be submitted in hard copy.
