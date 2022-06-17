@@ -68,11 +68,11 @@ Continuous review to finalise the delivery. Weekly objectives are:
          * Added class diagram and worked on component diagram
 
 2. Alba - 
-          * Gantt Chart
-          * Network Diagram
-          * Activity Table
-          * Update Non-Functional Requirements
-          * Prepared final document to print
+* Gantt Chart
+* Network Diagram
+* Activity Table
+* Update Non-Functional Requirements
+* Prepared final document to print
 
 3. Me - * Testing API via Postman
         * Wrote test cases
