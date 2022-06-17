@@ -123,3 +123,10 @@ We put them into the repository at the end of the meeting, and our leader create
 
 # **Week 10**
 We scheduled two online meetings this week, on Tuesday and Thursday, respectively. Work on the application as usual (backend rest API part and frontend part). We covered the tasks for this week at our first meeting:
+
+- Finishing work in the backend and frontend on application.Added class diagram.(Dea)
+- Finishing work with activity diagrams, sequence and swimlanes. Also worked on updating non-functional requirement.(Alba)
+- Testing API with Postman (Bjorn)
+- Additional work on sequence diagram and activity diagrams.Added alerts in frontend.(Petrika)
+- Component Diagram (Bora)
+- Added alerts in frontend (Henri)
