@@ -80,3 +80,19 @@ We scheduled two online meetings for this week, on Sunday and Thursday, respecti
 I worked on domain requirements, with the help of Alba, and then
 I made the all the neseccary "Collaboration DIagrams", which were a part of my taks. 
 At the second meeting, we helped each other for the errors we faced off and we made some test for the API using PostMan.In the end of the meeting our leader prepared the meeting report.
+
+# **Week 8**
+
+We scheduled two online meetings for this week, on Sunday and Thursday, respectively. The application is still being worked on (backend rest API part and frontend part). We covered the tasks for this week at our first meeting:
+
+-Configure Spring Security, implement relationships of entities in Spring Boot, Blog Controller, Post Controller(Dea)
+-Added additional tables to DB and entities in Java (Alba)
+-Testing API with Postman (Bjorn)
+-Additional work on sequence diagram(Petrika)
+-Additional work on DFD (Bora)
+-Work on collaboration diagrams (Henri)
+
+The deadline for the aforementioned responsibilities is Thursday evening.
+Now that the project is almost finished, I came up with a better approach that helped me generate the collaboration diagrams for these cases:
+Blogger logs out, blog visitors create profiles, the administrator accepts/denies blogs, etc...
+I created them using the draw.oi tool after several sketching. We discussed the progress at the second meeting and updated some of the diagrams that had some errors. We also assisted Dea in completing the database design as quickly as possible so that she could continue working on the Rest API with Spring Boot. We put these into the repository at the end of the meeting.
